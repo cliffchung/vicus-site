@@ -12,15 +12,16 @@
 <header><img src="icon.png" alt=""><a href="./">Vicus</a></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="lead">Last updated 13 November 2026. This policy covers the Vicus apps for iPhone and Apple Watch.</p>
+<p class="lead">Last updated 29 November 2026. This policy covers the Vicus apps for iPhone and Apple Watch.</p>
 
 <p class="note">The short version: there is no account, no advertising and no tracking, and we do not receive your data. Your workouts, routes, calendar and health data stay on your iPhone and Apple Watch and in Apple Health. To plan a route and show the weather, the app asks outside map and weather services about the area around your start; those requests carry that location and nothing that says who you are.</p>
 
 <h2>What stays on your devices</h2>
 <ul>
 <li><strong>Health and fitness data.</strong> With your permission Vicus reads workouts, heart rate and related measurements from Apple Health to build and adjust your plan and to describe each session afterwards. It saves the workouts you record with Vicus, with their routes, to Apple Health. None of it is sent to us or to anyone else.</li>
-<li><strong>Location.</strong> Vicus uses your location to start routes where you are and to follow and record a workout. The recorded route is saved to Apple Health on your devices.</li>
-<li><strong>Calendar.</strong> With your permission Vicus reads your calendar on the iPhone to find time for sessions, and writes the sessions you accept to a calendar of its own. Calendar contents are not sent anywhere.</li>
+<li><strong>Location.</strong> Vicus uses your location to start routes where you are and to follow and record a workout. A workout you start on the iPhone records its route while the screen is off; location is used only while you are in the app or in a workout you started, never in the background otherwise. The recorded route is saved to Apple Health on your devices.</li>
+<li><strong>Calendar.</strong> With your permission Vicus reads your calendar on the iPhone to find time for sessions, and if you choose, adds your plan to a separate calendar named Vicus. Calendar contents are not sent anywhere.</li>
+<li><strong>Notifications, widgets, the Lock Screen and Siri.</strong> Reminders, the Today and Week widgets, the Live Activity of a workout on your Lock Screen and Dynamic Island, and the Siri and Shortcuts phrase that says today's session are made on your iPhone from what is already there. They send nothing anywhere. A short note before a session can break through a Focus; the other notes do not.</li>
 <li><strong>Your answers and preferences.</strong> What you tell Vicus about your goal, your health and what you liked or changed stays in the app on your iPhone.</li>
 <li><strong>The words after a workout.</strong> Every number in a debrief is computed on your iPhone. On iPhones with Apple Intelligence, Apple's on-device model may put those numbers into sentences; that happens on the iPhone.</li>
 </ul>
@@ -33,14 +34,15 @@
 <tr><td>OpenStreetMap data servers (the Overpass API at overpass-api.de and overpass.kumi.systems)</td><td>The corners of a box of streets around where your route starts</td><td>To get the street map that routes are planned from, on your iPhone</td></tr>
 <tr><td>Open-Meteo (open-meteo.com)</td><td>Your start location rounded to about one kilometre</td><td>The forecast and air quality for your sessions</td></tr>
 <tr><td>Apple Maps</td><td>The area of the map you are looking at</td><td>To draw the map</td></tr>
-<tr><td>Hugging Face (huggingface.co)</td><td>A one-time download request, with no information about you</td><td>To fetch the voice the coach speaks in</td></tr>
+<tr><td>Hugging Face (huggingface.co)</td><td>A one-time download request, with no information about you. It starts by itself only on Wi-Fi; if you tap Download now it can use mobile data</td><td>To fetch the voice that speaks street names, only after you turn street names on</td></tr>
 </table>
 </div>
+<p>The street map and forecast are also refreshed overnight in the background so the morning plan is ready; those requests are the same as above.</p>
 <p>As with any internet request, these services see the IP address the request comes from. The requests do not include your name, an account, an advertising identifier or your health data. Each service handles what it receives under its own privacy policy.</p>
 <p>If you open a link to directions in another maps app, that app receives the places in the link.</p>
 
 <h2>Logs you choose to send</h2>
-<p>Settings has a <strong>Send logs</strong> button. It makes a file of what Vicus said and did in your recent workouts, including the coaching lines with the heart rates and paces spoken in them, and opens the share sheet. The file goes only where you send it. If you email it to us for help, we use it to look into your problem and for nothing else.</p>
+<p>Settings has a <strong>Send logs</strong> button. It makes a file of what Vicus said and did in your recent workouts, including the coaching lines with the heart rates and paces spoken in them, and opens the share sheet. The file goes only where you send it. In Settings, About, <strong>Email us</strong> opens a message to us with only the app version, iOS version and iPhone model; <strong>Email us with logs</strong> attaches the same file as Send logs. You read the message before it goes. If you email us, we use what you send to look into your problem and for nothing else.</p>
 
 <h2>What we do not do</h2>
 <ul>
@@ -51,7 +53,7 @@
 </ul>
 
 <h2>Keeping and deleting your data</h2>
-<p>Because your data is on your devices, you control it. Deleting Vicus removes the data it keeps. Workouts saved to Apple Health remain until you delete them in the Health app. You can withdraw Health, Location or Calendar access at any time in Settings on your iPhone.</p>
+<p>Because your data is on your devices, you control it. Deleting Vicus removes the data it keeps. Workouts saved to Apple Health remain until you delete them in the Health app; on a past workout in History, <strong>Delete from Health</strong> removes the records Vicus saved for it. You can withdraw Health, Location or Calendar access at any time in Settings on your iPhone.</p>
 
 <h2>Who Vicus is for</h2>
 <p>Vicus is for people aged 13 and over, and is rated 13+ on the App Store. It is not directed to children under 13 and we do not knowingly collect information from them.</p>
