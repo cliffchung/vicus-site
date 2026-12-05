@@ -12,7 +12,7 @@
 <header><img src="icon.png" alt=""><a href="./">Vicus</a></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="lead">Last updated 4 December 2026. This policy covers the Vicus apps for iPhone and Apple Watch.</p>
+<p class="lead">Last updated 5 December 2026. This policy covers the Vicus apps for iPhone and Apple Watch.</p>
 
 <p class="note">The short version: there is no account, no advertising and no tracking, and we do not receive your data unless you choose to share anonymous usage counts (off by default). Your workouts, routes, calendar and health data stay on your iPhone and Apple Watch and in Apple Health. Your settings and health-check answers are also kept in your own iCloud, where we cannot see them, so a new phone can restore them. To plan a route and show the weather, the app asks outside map and weather services about the area around your start; those requests carry that location and nothing that says who you are.</p>
 
@@ -31,7 +31,8 @@
 <div class="wide">
 <table>
 <tr><th>Service</th><th>What is sent</th><th>Why</th></tr>
-<tr><td>OpenStreetMap data servers (the Overpass API at overpass-api.de and overpass.kumi.systems)</td><td>The corners of a box of streets around where your route starts</td><td>To get the street map that routes are planned from, on your iPhone</td></tr>
+<tr><td>Our own map-data host (Cloudflare R2, pub-293da34e10664aaf9aacc29c467d83a7.r2.dev)</td><td>The name of a map square about 7 km across that covers your area. It is not your exact location. No account or ID is sent</td><td>To get the street map that routes are planned from, on your iPhone</td></tr>
+<tr><td>OpenStreetMap data servers (the Overpass API at overpass-api.de and overpass.kumi.systems), only if our host has no map for your area or cannot be reached</td><td>The corners of a box of streets around where your route starts</td><td>To get the same street map from the public servers instead</td></tr>
 <tr><td>Open-Meteo (open-meteo.com)</td><td>Your start location rounded to about one kilometre</td><td>The forecast and air quality for your sessions</td></tr>
 <tr><td>Apple Maps</td><td>The area of the map you are looking at</td><td>To draw the map</td></tr>
 <tr><td>Hugging Face (huggingface.co)</td><td>A one-time download request, with no information about you. It starts by itself only on Wi-Fi; if you tap Download now it can use mobile data</td><td>To fetch the voice that speaks street names, only after you turn street names on</td></tr>
@@ -75,7 +76,7 @@
 <p><strong>How long we keep it.</strong> Events are kept for 13 months and then deleted. That period is our own choice, not one TelemetryDeck sets. The counts are used only to improve Vicus, never for advertising or tracking.</p>
 
 <h2>Logs you choose to send</h2>
-<p>Settings has a <strong>Send logs</strong> button. It makes a file of what Vicus said and did in your recent workouts, including the coaching lines with the heart rates and paces spoken in them, and opens the share sheet. The file goes only where you send it. In Settings, About, <strong>Email us</strong> opens a message to us with only the app version, iOS version and iPhone model; <strong>Email us with logs</strong> attaches the same file as Send logs. You read the message before it goes. If you email us, we use what you send to look into your problem and for nothing else.</p>
+<p>Settings, Advanced has a <strong>Send logs</strong> button. It makes a file of what Vicus said and did in your recent workouts, including the coaching lines with the heart rates and paces spoken in them, and opens the share sheet. The file goes only where you send it. In Settings, About, <strong>Email us</strong> opens a message to us. You read the message before it goes. If you email us, we use what you send to look into your problem and for nothing else.</p>
 
 <h2>What we do not do</h2>
 <ul>
